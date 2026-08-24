@@ -1,0 +1,6 @@
+*.csv
+*.mdb
+__pycache__/
+*.pyc
+.venv/
+figures/*.png
